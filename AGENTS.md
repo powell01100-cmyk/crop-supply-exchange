@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Decisions
+- Bilingual text lives in src/lib/i18n.tsx (UI strings) and Bi objects in src/lib/data.ts; prices via money()/priceLine() so Burmese digits stay consistent.
+- Cart and posted listings use browser storage for now until a shared database is added.
